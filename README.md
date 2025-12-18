@@ -55,3 +55,10 @@ Metrik Evaluasi
 - R² Score
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE).
+
+
+dengan catatan:
+- UAS_KA_Kelompok_1(1).ipynb
+Notebook ini merepresentasikan skenario baseline, di mana tidak dilakukan penanganan outlier. Dataset digunakan dalam kondisi asli untuk melihat performa awal model Linear Regression, Random Forest, dan Artificial Neural Network (ANN).
+- UAS_KA_Kelompok_1.ipynb
+Notebook ini merepresentasikan skenario optimasi, di mana penanganan outlier diterapkan menggunakan metode yang sesuai dengan karakteristik distribusi data (seperti log transform, winsorization, atau IQR capping). Tujuan dari skenario ini adalah untuk meningkatkan stabilitas model dan menurunkan nilai error prediksi.
